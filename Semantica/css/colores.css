@@ -1,0 +1,22 @@
+.nombredecolor{
+    color:pink; color: violet; color: lightcoral
+}
+
+.coloresRGB{
+    color:rgb(red,green,blue);
+    color:rgb(255,0,0)
+    }
+
+    .coloresHexadecimales{
+        color: #00a190;
+        color: #aa0150; 
+        color: #ff0700; 
+    }
+
+    .coloresRGBA{
+       background-color: rgba(400, 22, 20, 0.5);
+
+color: rgba(400, 22, 20, 0.5); 
+
+    }
+

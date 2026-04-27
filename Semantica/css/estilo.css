@@ -1,0 +1,71 @@
+h1 {
+
+
+    text-align: center;
+    color: rgb(58, 2, 44);
+text-shadow: 10px 10px 10px #d68c8c;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(248, 245, 197);
+    padding-top: 40px;
+    padding-right: 70px;
+    padding-bottom: 40px;
+    padding-left: 70px;
+    margin-top: 50px;
+    border-top: #eb83d9 2xp double;
+    border-right: #630453 8xp dotted;
+    border-bottom: #eb83d9 5xp;
+    border-left: 3xp #630453;
+
+}
+
+
+body {
+    background-color: rgb(244, 247, 218);
+    background-image: url(../a7e01c0fd8b3a96f0908a7d64f2cf15d-textura-de-la-pared-del-grunge.webp);
+}
+
+#logo {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(244, 245, 238);
+    text-align: center;
+    line-height: 150px;
+    font-size: 100xp;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(240, 142, 215);
+    border-radius: 50%;
+   -webkit-box-shadow: 20px 20px 20px 0 #FFA3AC;
+-webkit-box-shadow: 0 0 20px 20px #FF6680;
+box-shadow: 0 0 20px 20px #FF6680;
+
+
+}
+#logo:hover{
+ 
+transform: scale(1.5) rotate(150deg);
+
+transition: all 1s linear;  
+outline: 3px dashed #f11818;
+outline-offset: -5px;
+
+}
+header {
+    background: rgb(241, 151, 181) url(../2764.webp)no-repeat center !important;
+    background-size: 200px !important;
+     padding: 15px;
+}
+
+
+
+a {
+    color: #eb83d9;
+}
+
+.todo {
+    background-color: antiquewhite;
+    max-width: 1200px;
+    margin: auto;
+}
